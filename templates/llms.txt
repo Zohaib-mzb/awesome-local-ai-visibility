@@ -1,0 +1,38 @@
+# Your Business Name
+
+> Licensed plumbing company serving Toronto and Mississauga since 2012. Emergency repairs 24/7, water heater installation and drain cleaning for homes and small businesses.
+
+Phone: +1-416-555-0100
+Address: 123 Main Street, Unit 4, Toronto, ON M5V 1A1, Canada
+Hours: Monday to Friday 9:00-18:00, Saturday 10:00-14:00, emergency line 24/7
+Service area: Toronto, Mississauga, Etobicoke, North York
+
+## Services
+
+- [Emergency plumbing](https://example.com/services/emergency-plumbing): 24/7 response, typical arrival within 60 minutes in Toronto.
+- [Water heater installation](https://example.com/services/water-heaters): Tank and tankless units, same-week installation.
+- [Drain cleaning](https://example.com/services/drain-cleaning): Camera inspection and hydro jetting.
+
+## About
+
+- [About us](https://example.com/about): Owners, licences, insurance and years in business.
+- [Pricing](https://example.com/pricing): Service call fee and common job price ranges.
+- [Reviews](https://example.com/reviews): What customers say, with links to Google and Yelp.
+
+## Contact
+
+- [Book a visit](https://example.com/contact): Online booking form and phone number.
+
+## Optional
+
+- [Blog](https://example.com/blog): Maintenance tips for homeowners.
+
+<!--
+How to use:
+- Save as llms.txt at the root of your site: https://example.com/llms.txt
+- Keep facts identical to your website and Google Business Profile.
+- Format follows https://llmstxt.org/ : one H1, a short summary in a
+  blockquote, then sections of links. Lines after the summary are plain notes.
+- llms.txt is an optional convention. It does not replace robots.txt,
+  structured data or a complete Business Profile.
+-->
