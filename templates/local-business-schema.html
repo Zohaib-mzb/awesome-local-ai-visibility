@@ -1,0 +1,93 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://example.com/#business",
+  "name": "Your Business Name",
+  "description": "One or two plain sentences: what you do, for whom, and where. Use the same wording as your Google Business Profile.",
+  "url": "https://example.com/",
+  "telephone": "+1-416-555-0100",
+  "email": "hello@example.com",
+  "priceRange": "$$",
+  "image": [
+    "https://example.com/images/storefront.jpg",
+    "https://example.com/images/team.jpg"
+  ],
+  "logo": "https://example.com/images/logo.png",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "123 Main Street, Unit 4",
+    "addressLocality": "Toronto",
+    "addressRegion": "ON",
+    "postalCode": "M5V 1A1",
+    "addressCountry": "CA"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 43.6426,
+    "longitude": -79.3871
+  },
+  "areaServed": [
+    { "@type": "City", "name": "Toronto" },
+    { "@type": "City", "name": "Mississauga" }
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "10:00",
+      "closes": "14:00"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Service one",
+          "description": "What this service includes, in one sentence."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Service two",
+          "description": "What this service includes, in one sentence."
+        }
+      }
+    ]
+  },
+  "sameAs": [
+    "https://www.google.com/maps?cid=YOUR_CID",
+    "https://www.facebook.com/yourbusiness",
+    "https://www.instagram.com/yourbusiness",
+    "https://www.linkedin.com/company/yourbusiness",
+    "https://www.yelp.com/biz/yourbusiness"
+  ]
+}
+</script>
+
+<!--
+How to use:
+1. Change "@type" to the most specific type that fits, for example
+   "Dentist", "Plumber", "Restaurant", "AutoRepair", "BeautySalon" or
+   "MovingCompany". Full list: https://schema.org/LocalBusiness
+2. The name, address and phone must match your Google Business Profile,
+   Bing Places and Apple Business Connect exactly.
+3. Only list areaServed if you travel to customers. Remove "address"
+   street details if you work from home and hide your address on Google.
+4. Do not add review or rating markup about your own business. Google does
+   not show self-serving review stars for LocalBusiness.
+5. Paste the block into the <head> of your homepage (and contact page),
+   then test it: https://search.google.com/test/rich-results
+-->
