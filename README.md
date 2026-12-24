@@ -91,6 +91,7 @@ Most GEO and AEO resources are written for publishers and SaaS brands. This list
 - [Generative AI performance report](https://support.google.com/webmasters/answer/16984139) - How to read AI Overviews and AI Mode impressions in Search Console.
 - [Bing Webmaster Tools](https://www.bing.com/webmasters) - Home of the AI Performance report for Copilot citations.
 - [Local Falcon](https://www.localfalcon.com/) - Paid geo-grid rank tracker that also measures local visibility in ChatGPT, AI Mode and Gemini.
+- [Tokino free AI visibility scan](https://tokino.ai/free-scan) - Checks whether ChatGPT and other AI assistants name a US local business and who they name instead, with no account or card.
 
 ## Templates in This Repo
 
