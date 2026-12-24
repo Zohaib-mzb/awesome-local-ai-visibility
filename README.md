@@ -43,6 +43,7 @@ Most GEO and AEO resources are written for publishers and SaaS brands. This list
 - [Uncovering ChatGPT search sources](https://www.brightlocal.com/learn/local-seo/uncovering-chatgpt-search-sources/) - Which websites and directories ChatGPT cites for local queries.
 - [2026 Local Visibility Index coverage](https://searchengineland.com/ai-local-visibility-report-2026-468085) - SOCi's finding that most brands strong in local search are missing from ChatGPT, Gemini and Perplexity.
 - [Want to rank in ChatGPT? Focus on these review sites](https://whitespark.ca/blog/rank-in-chatgpt-review-sites/) - Data on which review platforms show up behind ChatGPT's local answers.
+- [Tokino AI Visibility Report: Home Services](https://tokino.ai/study) - ChatGPT named 260 of 2,373 sampled home-service listings across 10 US cities in November 2026, with questions, method and downloadable counts.
 
 ## Business Profiles and Listings
 
