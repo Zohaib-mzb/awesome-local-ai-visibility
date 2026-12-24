@@ -1,0 +1,68 @@
+# robots.txt template for local AI visibility
+# From: https://github.com/Zohaib-mzb/awesome-local-ai-visibility
+#
+# How to use:
+# 1. Replace example.com with your domain.
+# 2. Keep the "AI search and assistants" section as it is. These bots decide
+#    whether you can be cited in ChatGPT, Claude, Perplexity, Copilot and Google.
+# 3. Choose your policy for training bots (section 3). Blocking them does NOT
+#    remove you from AI search answers. Allowing them is a business decision.
+# 4. Upload to the root of your site: https://example.com/robots.txt
+# 5. Check that your CDN or firewall (Cloudflare, Wordfence, hosting "bot
+#    protection") is not blocking these bots, which robots.txt cannot fix.
+
+# --- 1. Classic search engines (feed Google AI features and Bing/Copilot) ---
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# --- 2. AI search and assistants (keep these allowed) ---
+# OpenAI: ChatGPT search results
+User-agent: OAI-SearchBot
+Allow: /
+
+# OpenAI: pages fetched when a ChatGPT user asks
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic: Claude search index
+User-agent: Claude-SearchBot
+Allow: /
+
+# Anthropic: pages fetched when a Claude user asks
+User-agent: Claude-User
+Allow: /
+
+# Perplexity: answer engine index
+User-agent: PerplexityBot
+Allow: /
+
+# Perplexity: pages fetched when a user asks
+User-agent: Perplexity-User
+Allow: /
+
+# --- 3. AI model training (your choice) ---
+# Default below: allowed. To opt out of training, change "Allow: /" to
+# "Disallow: /" for each bot. Google-Extended does not affect Google Search.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# --- 4. Everyone else ---
+User-agent: *
+Disallow: /wp-admin/
+Disallow: /cart/
+Disallow: /checkout/
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml
